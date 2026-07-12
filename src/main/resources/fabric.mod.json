@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "sniffers_hollow",
+  "version": "${version}",
+  "name": "Treacherous Vanilla",
+  "description": "Treacherous Vanilla: the Stalking Axle shadows you for three days then snaps, while a Hollow Sniffer summoned from the Sniffer's Call can be befriended into a bodyguard.",
+  "authors": ["PixelForge"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.pixelforge.sniffershollow.SniffersHollow"],
+    "client": ["com.pixelforge.sniffershollow.SniffersHollowClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
